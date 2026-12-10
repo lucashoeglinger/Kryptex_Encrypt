@@ -1,4 +1,4 @@
-#include "mesh/node.hpp"
+#include "mesh/node.h"
 
 #include <openssl/crypto.h>
 
