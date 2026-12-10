@@ -1,12 +1,12 @@
 #ifndef AESGCM_H
 #define AESGCM_H
-#include <cstdin>
+#include <iostream>
 #include <vector>
 
 namespace crypto{
     struct CiphertextBlob{
         std::vector<uint8_t> iv; //12 bytes
-        std::vecto<uint8_t> ciphertext; // Encrypted text
+        std::vector<uint8_t> ciphertext; // Encrypted text
         std::vector<uint8_t> tag;  // 16 bytes
     };
 

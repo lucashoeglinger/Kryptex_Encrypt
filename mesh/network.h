@@ -6,7 +6,7 @@
 #include <string>
 #include <vector>
 
-#include "mesh/node.hpp"
+#include "mesh/node.h"
 
 namespace mesh {
 
